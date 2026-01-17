@@ -1,67 +1,67 @@
-## **Project Navigation**
-### **[[1. Introduction]]**
-#### [[1.1 Project Overview]]
+# Project Navigation
+* [1. Introduction](1-Introduction)
+  * [Project Overview](1-Introduction#project-overview)
 
-### **[[2. Requirements & Backlog]]**
-#### [[2.1 Backlog Link: Commit & Pray Backlog]]
-#### [[2.2 User Story Format]]
-#### [[2.3 Naming Convention]]
+* [2. Requirements & Backlog](2-Requirements-Backlog)
+  * [Backlog Link: Commit & Pray Backlog](2-Requirements-Backlog#backlog-link-commit--pray-backlog)
+  * [User Story Format](2-Requirements-Backlog#user-story-format)
+  * [Naming Convention](2-Requirements-Backlog#naming-convention)
 
-### **[[3. Release Planning]]**
-#### **[[3.1 Release 1]]**
-##### [[3.1.1 Sprint 1 Summary]]
-##### [[3.1.2 Sprint 1 Retrospective]]
+* [3. Release Planning](3-Release-Planning)
+  * [Release 1](3-Release-Planning#release-1)
+    * [Sprint 1 Summary](3-Release-Planning#sprint-1-summary)
+    * [Sprint 1 Retrospective](3-Release-Planning#sprint-1-retrospective)
 
-### **[[4. Architecture]]**
-#### [[4.1 Overview of the architecture]]
-#### [[4.2 Domain Model]]
-#### [[4.3 Component Diagram]]
-#### [[4.4 ER Diagram]]
-#### [[4.5 Class Diagram]]
-#### [[4.6 Design Patterns]]
-#### [[4.7 External libraries]]
+* [4. Architecture](4-Architecture)
+  * [Overview of the architecture](4-Architecture#overview-of-the-architecture)
+  * [Domain Model](4-Architecture#domain-model)
+  * [Component Diagram](4-Architecture#component-diagram)
+  * [ER Diagram](4-Architecture#er-diagram)
+  * [Class Diagram](4-Architecture#class-diagram)
+  * [Design Patterns](4-Architecture#design-patterns)
+  * [External libraries](4-Architecture#external-libraries)
 
-### **[[5. User Interface Design]]**
-#### [[5.1 Personas]]
-#### [[5.2 Equity]]
-#### [[5.3 Mockups]]
+* [5. User Interface Design](5-User-Interface-Design)
+  * [Personas](5-User-Interface-Design#personas)
+  * [Equity](5-User-Interface-Design#equity)
+  * [Mockups](5-User-Interface-Design#mockups)
 
-### **[[6. Testing Plan & Report]]**
-#### [[6.1 Unit Testing]]
-#### [[6.2 Test code coverage]]
-#### [[6.3 Acceptance Testing]]
-#### [[6.4 System/End-2-End Tests]]
-#### **[[6.5 Usability testing]]**
-##### [[6.5.1 Metrics]]
-##### [[6.5.2 Tools]]
-##### [[6.5.3 User group characteristics/Load characteristics]]
-##### [[6.5.4 Test results]]
-##### [[6.5.5 Analysis and actions]]
+* [6. Testing Plan & Report](6-Testing-Plan-Report)
+  * [Unit Testing](6-Testing-Plan-Report#unit-testing)
+  * [Test code coverage](6-Testing-Plan-Report#test-code-coverage)
+  * [Acceptance Testing](6-Testing-Plan-Report#acceptance-testing)
+  * [System/End-2-End Tests](6-Testing-Plan-Report#systemend-2-end-tests)
+  * [Usability testing](6-Testing-Plan-Report#usability-testing)
+    * [Metrics](6-Testing-Plan-Report#metrics)
+    * [Tools](6-Testing-Plan-Report#tools)
+    * [User group characteristics/Load characteristics](6-Testing-Plan-Report#user-group-characteristicsload-characteristics)
+    * [Test results](6-Testing-Plan-Report#test-results)
+    * [Analysis and actions](6-Testing-Plan-Report#analysis-and-actions)
 
-### **[[7. Defect Tracking Report]]**
-#### **Release 1**
-##### [[Release 1 - Sprint 1]]
-##### [[Release 1 - Sprint 2]]
-#### **Release 2**
-##### [[Release 2 - Sprint 1]]
-##### [[Release 2 - Sprint 2]]
-#### **Release 3**
-##### [[Release 3 - Sprint 1]]
-##### [[Release 3 - Sprint 2]]
-#### **Release 4**
-##### [[Release 4 - Sprint 1]]
-##### [[Release 4 - Sprint 2]]
+* [7. Defect Tracking Report](7-Defect-Tracking-Report)
+  * [Release 1](7-Defect-Tracking-Report#release-1)
+    * [Sprint 1](7-Defect-Tracking-Report#sprint-1)
+    * [Sprint 2](7-Defect-Tracking-Report#sprint-2)
+  * [Release 2](7-Defect-Tracking-Report#release-2)
+    * [Sprint 1](7-Defect-Tracking-Report#sprint-1-1)
+    * [Sprint 2](7-Defect-Tracking-Report#sprint-2-1)
+  * [Release 3](7-Defect-Tracking-Report#release-3)
+    * [Sprint 1](7-Defect-Tracking-Report#sprint-1-2)
+    * [Sprint 2](7-Defect-Tracking-Report#sprint-2-2)
+  * [Release 4](7-Defect-Tracking-Report#release-4)
+    * [Sprint 1](7-Defect-Tracking-Report#sprint-1-3)
+    * [Sprint 2](7-Defect-Tracking-Report#sprint-2-3)
 
-### **[[8. Code Review Report]]**
-#### [[Release 1]]
-#### [[Release 2]]
-#### [[Release 3]]
-#### [[Release 4]]
+* [8. Code Review Report](8-Code-Review-Report)
+  * [Release 1](8-Code-Review-Report#release-1)
+  * [Release 2](8-Code-Review-Report#release-2)
+  * [Release 3](8-Code-Review-Report#release-3)
+  * [Release 4](8-Code-Review-Report#release-4)
 
-### **[[9. Refactoring Report]]**
+* [9. Refactoring Report](9-Refactoring-Report)
 
-### **[[10. Quality Measurements]]**
+* [10. Quality Measurements](10-Quality-Measurements)
 
-### **[[11. Professional Ethics]]**
+* [11. Professional Ethics](11-Professional-Ethics)
 
-### _[[Appendix]]_
+* [Appendix](Appendix)
