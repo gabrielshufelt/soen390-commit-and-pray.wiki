@@ -39,10 +39,3 @@ Each section corresponds to a course deliverable and is updated incrementally af
 
 - **GitHub Repository:** https://github.com/gabrielshufelt/soen390-commit-and-pray.git 
 
----
-
-## Team Information
-
-**Course:** SOEN 390  
-**Term:** Winter 2026  
-**Team Name:** Commit and Pray
