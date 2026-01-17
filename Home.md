@@ -8,7 +8,7 @@ The purpose of this wiki is to provide a **clear and structured overview** of:
 - Sprint planning and progress
 - System architecture and design decisions
 - User interface design and accessibility considerations
-- Testing, quality metrics, and maintenance reports
+- Testing, quality metrics and maintenance reports
 
 ---
 
