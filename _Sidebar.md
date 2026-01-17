@@ -1,62 +1,25 @@
 # Project Navigation
 * [1. Introduction](1.-Introduction)
-  * [Project Overview](1.-Introduction#project-overview)
 
 * [2. Requirements & Backlog](2.-Requirements-&-Backlog)
-  * [Backlog Link: Commit & Pray Backlog](2.-Requirements-&-Backlog#21-backlog-link-commit--pray-backlog)
-  * [User Story Format](2.-Requirements-&-Backlog#22-user-story-format)
-  * [Naming Convention](2.-Requirements-&-Backlog#23-naming-convention)
+
 
 * [3. Release Planning](3.-Release-Planning)
-  * [Release 1](3.-Release-Planning#31-release-1)
-    * [Sprint 1 Summary](3.-Release-Planning#311-sprint-1-summary)
-    * [Sprint 1 Retrospective](3.-Release-Planning#312-sprint-1-retrospective)
+
 
 * [4. Architecture](4.-Architecture)
-  * [Overview of the architecture](4.-Architecture#41-overview-of-the-architecture)
-  * [Domain Model](4.-Architecture#42-domain-model)
-  * [Component Diagram](4.-Architecture#43-component-diagram)
-  * [ER Diagram](4.-Architecture#44-er-diagram)
-  * [Class Diagram](4.-Architecture#45-class-diagram)
-  * [Design Patterns](4.-Architecture#46-design-patterns)
-  * [External libraries](4.-Architecture#47-external-libraries)
+
 
 * [5. User Interface Design](5.-User-Interface-Design)
-  * [Personas](5.-User-Interface-Design#51-personas)
-  * [Equity](5.-User-Interface-Design#52-equity)
-  * [Mockups](5.-User-Interface-Design#53-mockups)
+
 
 * [6. Testing Plan & Report](6.-Testing-Plan-&-Report)
-  * [Unit Testing](6.-Testing-Plan-&-Report#61-unit-testing)
-  * [Test code coverage](6.-Testing-Plan-&-Report#62-test-code-coverage)
-  * [Acceptance Testing](6.-Testing-Plan-&-Report#63-acceptance-testing)
-  * [System/End-2-End Tests](6.-Testing-Plan-&-Report#64-systemend-2-end-tests)
-  * [Usability testing](6.-Testing-Plan-&-Report#65-usability-testing)
-    * [Metrics](6.-Testing-Plan-&-Report#651-metrics)
-    * [Tools](6.-Testing-Plan-&-Report#652-tools)
-    * [User group characteristics/Load characteristics](6.-Testing-Plan-&-Report#653-user-group-characteristicsload-characteristics)
-    * [Test results](6.-Testing-Plan-&-Report#654-test-results)
-    * [Analysis and actions](6.-Testing-Plan-&-Report#655-analysis-and-actions)
+
 
 * [7. Defect Tracking Report](7.-Defect-Tracking-Report)
-  * [Release 1](7.-Defect-Tracking-Report#71-release-1)
-    * [Sprint 1](7.-Defect-Tracking-Report#711-sprint-1)
-    * [Sprint 2](7.-Defect-Tracking-Report#712-sprint-2)
-  * [Release 2](7.-Defect-Tracking-Report#72-release-2)
-    * [Sprint 1](7.-Defect-Tracking-Report#721-sprint-1)
-    * [Sprint 2](7.-Defect-Tracking-Report#722-sprint-2)
-  * [Release 3](7.-Defect-Tracking-Report#73-release-3)
-    * [Sprint 1](7.-Defect-Tracking-Report#731-sprint-1)
-    * [Sprint 2](7.-Defect-Tracking-Report#732-sprint-2)
-  * [Release 4](7.-Defect-Tracking-Report#74-release-4)
-    * [Sprint 1](7.-Defect-Tracking-Report#741-sprint-1)
-    * [Sprint 2](7.-Defect-Tracking-Report#742-sprint-2)
-
+  
 * [8. Code Review Report](8.-Code-Review-Report)
-  * [Release 1](8.-Code-Review-Report#81-release-1)
-  * [Release 2](8.-Code-Review-Report#82-release-2)
-  * [Release 3](8.-Code-Review-Report#83-release-3)
-  * [Release 4](8.-Code-Review-Report#84-release-4)
+
 
 * [9. Refactoring Report](9.-Refactoring-Report)
 
