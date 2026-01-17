@@ -1,2 +1,2 @@
 Welcome to the soen390-commit-and-pray wiki!
-https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fgifdb.com%2Fgif%2Fcute-kitten-cat-angry-working-computer-fy0h8njh2fmotcse.html&ved=0CBUQjRxqFwoTCIjtlJeykZIDFQAAAAAdAAAAABA_&opi=89978449
+![Alt Text](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fgifdb.com%2Fgif%2Fcute-kitten-cat-angry-working-computer-fy0h8njh2fmotcse.html&ved=0CBUQjRxqFwoTCIjtlJeykZIDFQAAAAAdAAAAABA_&opi=89978449)
