@@ -5,7 +5,7 @@
 * [2. Requirements & Backlog](2.-Requirements-Backlog)
   * [Backlog Link: Commit & Pray Backlog](2.-Requirements-Backlog#backlog-link-commit--pray-backlog)
   * [User Story Format](2.-Requirements-Backlog#user-story-format)
-  * [Naming Convention](2.-Requirements-Backlog#naming-convention)
+  * [Naming Convention](2.-Requirements-&-Backlog#23-naming-convention)
 
 * [3. Release Planning](3-Release-Planning)
   * [Release 1](3-Release-Planning#release-1)
