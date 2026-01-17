@@ -12,7 +12,7 @@
 ## * [6. Testing Plan & Report](6.-Testing-Plan-&-Report)
 
 ## * [7. Defect Tracking Report](7.-Defect-Tracking-Report)
-##  
+
 ## * [8. Code Review Report](8.-Code-Review-Report)
 
 ## * [9. Refactoring Report](9.-Refactoring-Report)
