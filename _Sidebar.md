@@ -1,5 +1,4 @@
 ## **Project Navigation**
----
 ### * **[[1. Introduction]]**
 ### * **[[2. Requirements & Backlog]]**
 ### * **[[3. Release Planning]]**
