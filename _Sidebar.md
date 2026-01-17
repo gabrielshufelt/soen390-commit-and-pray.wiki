@@ -2,9 +2,9 @@
 * [1. Introduction](1.-Introduction)
   * [Project Overview](1.-Introduction#project-overview)
 
-* [2. Requirements & Backlog](2.-Requirements-Backlog)
-  * [Backlog Link: Commit & Pray Backlog](2.-Requirements-Backlog#backlog-link-commit--pray-backlog)
-  * [User Story Format](2.-Requirements-Backlog#user-story-format)
+* [2. Requirements & Backlog](2.-Requirements-&-Backlog)
+  * [Backlog Link: Commit & Pray Backlog](2.-Requirements-&-Backlog#21backlog-link-commit--pray-backlog)
+  * [User Story Format](2.-Requirements-&-Backlog#22-user-story-format)
   * [Naming Convention](2.-Requirements-&-Backlog#23-naming-convention)
 
 * [3. Release Planning](3-Release-Planning)
