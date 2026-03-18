@@ -1,24 +1,24 @@
-# Project Navigation
-## [1. Introduction](1.-Introduction)
+# # Project Navigation
+# ## [1. Introduction](1.-Introduction)
 
-## [2. Requirements & Backlog](2.-Requirements-&-Backlog)
-### 2.1 Backlog
-## [3. Release Planning](3.-Release-Planning)
+# ## [2. Requirements & Backlog](2.-Requirements-&-Backlog)
 
-## [4. Architecture](4.-Architecture)
+# ## [3. Release Planning](3.-Release-Planning)
 
-## [5. User Interface Design](5.-User-Interface-Design)
+# ## [4. Architecture](4.-Architecture)
 
-## [6. Testing Plan & Report](6.-Testing-Plan-&-Report)
+# ## [5. User Interface Design](5.-User-Interface-Design)
 
-## [7. Defect Tracking Report](7.-Defect-Tracking-Report)
+# ## [6. Testing Plan & Report](6.-Testing-Plan-&-Report)
 
-## [8. Code Review Report](8.-Code-Review-Report)
+# ## [7. Defect Tracking Report](7.-Defect-Tracking-Report)
 
-## [9. Refactoring Report](9.-Refactoring-Report)
+# ## [8. Code Review Report](8.-Code-Review-Report)
 
-## [10. Quality Measurements](10.-Quality-Measurements)
+# ## [9. Refactoring Report](9.-Refactoring-Report)
 
-## [11. Professional Ethics](11.-Professional-Ethics)
+# ## [10. Quality Measurements](10.-Quality-Measurements)
 
-## [Appendix](Appendix)
+# ## [11. Professional Ethics](11.-Professional-Ethics)
+
+# ## [Appendix](Appendix)
