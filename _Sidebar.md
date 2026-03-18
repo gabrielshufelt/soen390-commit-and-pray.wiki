@@ -2,7 +2,7 @@
 ## [1. Introduction](1.-Introduction)
 
 ## [2. Requirements & Backlog](2.-Requirements-&-Backlog)
-## 2.1 Backlog
+### 2.1 Backlog
 ## [3. Release Planning](3.-Release-Planning)
 
 ## [4. Architecture](4.-Architecture)
